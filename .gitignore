@@ -1,0 +1,7 @@
+.DS_Store
+*.iso
+*.qcow2
+*.utm/
+*.pcap
+*.pcapng
+.env
