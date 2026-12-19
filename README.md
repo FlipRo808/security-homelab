@@ -25,7 +25,7 @@ Background: Army Reserve OR Tech, veteran, and full-time cath lab tech. I'm espe
 
 | # | Lab | Focus | Status |
 |---|---|---|---|
-| 01 | [Linux Hardening](01-linux-hardening/) | Firewall, SSH keys, updates, permissions | Planned |
+| 01 | [Linux Hardening](01-linux-hardening/) | Firewall, SSH keys, updates, fail2ban, kernel settings (Lynis 63 → 78) | Complete |
 | 02 | [Network Recon](02-network-recon/) | nmap scanning, attack surface, remediation | Planned |
 | 03 | [Web App Attacks](03-web-app-attacks/) | OWASP Juice Shop, OWASP Top 10 | Planned |
 | 04 | [Traffic Analysis](04-traffic-analysis/) | Wireshark, spotting attacks on the wire | Planned |
